@@ -1,0 +1,190 @@
+[
+ {
+  "name": "Trip time",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 18.0
+   },
+   {
+    "label": "Speed (km/h)",
+    "default": 6.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Downstream speed",
+  "unit": "km/h",
+  "fields": [
+   {
+    "label": "Paddle speed (km/h)",
+    "default": 6.0
+   },
+   {
+    "label": "Current (km/h)",
+    "default": 2.0
+   }
+  ],
+  "expr": "a+b"
+ },
+ {
+  "name": "Upstream time",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 12.0
+   },
+   {
+    "label": "Paddle (km/h)",
+    "default": 6.0
+   },
+   {
+    "label": "Current (km/h)",
+    "default": 2.0
+   }
+  ],
+  "expr": "a/(b-c)"
+ },
+ {
+  "name": "Calories paddling",
+  "unit": "kcal",
+  "fields": [
+   {
+    "label": "Minutes",
+    "default": 120.0
+   },
+   {
+    "label": "Weight (kg)",
+    "default": 75.0
+   }
+  ],
+  "expr": "a*b*0.09"
+ },
+ {
+  "name": "Payload margin",
+  "unit": "kg",
+  "fields": [
+   {
+    "label": "Capacity (kg)",
+    "default": 140.0
+   },
+   {
+    "label": "Paddler (kg)",
+    "default": 75.0
+   },
+   {
+    "label": "Gear (kg)",
+    "default": 25.0
+   }
+  ],
+  "expr": "a-b-c"
+ },
+ {
+  "name": "Water needed",
+  "unit": "L",
+  "fields": [
+   {
+    "label": "Hours",
+    "default": 5.0
+   },
+   {
+    "label": "Litres per hour",
+    "default": 0.6
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Paddle strokes",
+  "unit": "strokes",
+  "fields": [
+   {
+    "label": "Minutes",
+    "default": 90.0
+   },
+   {
+    "label": "Strokes per minute",
+    "default": 50.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Shuttle cost split",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Fuel cost (\u20ac)",
+    "default": 36.0
+   },
+   {
+    "label": "People",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Wind drift estimate",
+  "unit": "m",
+  "fields": [
+   {
+    "label": "Crossing (m)",
+    "default": 800.0
+   },
+   {
+    "label": "Drift (%)",
+    "default": 8.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Boat cost per trip",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Boat price (\u20ac)",
+    "default": 900.0
+   },
+   {
+    "label": "Trips",
+    "default": 60.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Average speed needed",
+  "unit": "km/h",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 24.0
+   },
+   {
+    "label": "Hours available",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Group pace gap",
+  "unit": "min",
+  "fields": [
+   {
+    "label": "Fast time (min)",
+    "default": 150.0
+   },
+   {
+    "label": "Slow time (min)",
+    "default": 175.0
+   }
+  ],
+  "expr": "b-a"
+ }
+]
